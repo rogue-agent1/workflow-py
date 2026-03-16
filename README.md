@@ -1,0 +1,1 @@
+# workflow-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 workflow.py\n```\n
